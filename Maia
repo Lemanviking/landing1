@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclusive Preview</title>
+
+<style>
+body{
+background:#111;
+font-family:Arial;
+color:white;
+text-align:center;
+margin:0;
+}
+
+.container{
+max-width:420px;
+margin:auto;
+padding:20px;
+}
+
+h1{
+font-size:28px;
+margin-top:20px;
+}
+
+.preview{
+filter:blur(12px);
+border-radius:10px;
+width:100%;
+margin-top:20px;
+}
+
+.stats{
+margin-top:15px;
+color:#ccc;
+font-size:14px;
+}
+
+button{
+margin-top:25px;
+background:#ff2d55;
+color:white;
+border:none;
+padding:18px;
+width:100%;
+font-size:20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff0033;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Exclusive 18+ Content 🔥</h1>
+
+<img src="photo.jpg" class="preview">
+
+<div class="stats">
+✔ 18.7K fans<br>
+✔ Free subscription<br>
+✔ Daily new content
+</div>
+
+<button onclick="go()">VIEW MY PRIVATE PAGE</button>
+
+</div>
+
+<script>
+function go(){
+window.location.href="https://bit.ly/4rx4yOg";
+}
+</script>
+
+</body>
+</html>
